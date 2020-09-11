@@ -1,3 +1,6 @@
+### 18 September 2020 - Full Team Meeting
+Agenda:
+***
 ### 11 September 2020 - Full Team Meeting
 Agenda:
 ***
