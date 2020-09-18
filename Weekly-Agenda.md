@@ -1,5 +1,8 @@
 ### 18 September 2020 - Full Team Meeting
-Agenda:
+Agenda: 
+* Updates from new members
+* Updates from imaging team 
+* Review open issues
 ***
 ### 11 September 2020 - Full Team Meeting
 Agenda:
