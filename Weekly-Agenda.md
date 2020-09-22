@@ -1,3 +1,7 @@
+### 25 September 2020 - Full Team Meeting
+Agenda: 
+* Placeholder
+***
 ### 18 September 2020 - Full Team Meeting
 Agenda: 
 * Updates from new members
