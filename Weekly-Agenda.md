@@ -1,6 +1,7 @@
 ### 25 September 2020 - Full Team Meeting
 Agenda: 
 * Discuss clinical data pull and integration
+* Overview of Live Server VS Code extension
 ***
 ### 18 September 2020 - Full Team Meeting
 Agenda: 
