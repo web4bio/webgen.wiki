@@ -1,6 +1,6 @@
 ### 25 September 2020 - Full Team Meeting
 Agenda: 
-* Placeholder
+* Discuss clinical data pull and integration
 ***
 ### 18 September 2020 - Full Team Meeting
 Agenda: 
