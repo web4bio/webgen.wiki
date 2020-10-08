@@ -1,3 +1,10 @@
+### 09 October 2020 - Full Team Meeting
+Agenda: 
+* Discuss how/if we want to enable the user to explore cohort and clinical data before pressing 'Submit'
+* Discuss general roadmap for user's interaction with app
+* Discuss the necessity of React.js for integrating image features into current app
+* Review progress on heatmap clustering
+***
 ### 25 September 2020 - Full Team Meeting
 Agenda: 
 * Discuss clinical data pull and integration
