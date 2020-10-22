@@ -22,7 +22,6 @@ Agenda:
 * Review open issues
 ***
 ### 11 September 2020 - Full Team Meeting
-Agenda:
 ***
 ### 04 September 2020 - Full Team Meeting
 To do's for everyone for next week:
