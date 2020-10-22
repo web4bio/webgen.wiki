@@ -1,3 +1,5 @@
+### 23 October 2020 - Full Team Meeting
+
 ### 16 October 2020 - Full Team Meeting
 * Reminder for peer evaluations
 
