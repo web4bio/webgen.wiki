@@ -1,5 +1,9 @@
 ### 23 October 2020 - Full Team Meeting
 ***
+Agenda:
+* Updates from gitter re: react
+* Imaging progress
+* Master merge and clinical selectors
 ### 16 October 2020 - Full Team Meeting
 * Reminder for peer evaluations
 ***
