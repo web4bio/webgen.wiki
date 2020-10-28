@@ -1,3 +1,9 @@
+### 30 October 2020 - Full Team Meeting
+***
+Agenda:
+* Image Tab Update
+* Clinical selectors via plotly
+* Violin presentation format
 ### 23 October 2020 - Full Team Meeting
 ***
 Agenda:
