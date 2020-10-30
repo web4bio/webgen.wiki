@@ -3,7 +3,7 @@
 Agenda:
 * Image Tab Update
 * Clinical selectors via plotly
-* Violin presentation format
+* Violin presentation format/Tooltip bug
 ### 23 October 2020 - Full Team Meeting
 ***
 Agenda:
