@@ -1,3 +1,9 @@
+### 13 November 2020 - Full Team Meeting
+***
+Agenda:
+* Release Branch
+* Clinical selectors via plotly and filtering
+* Potential for publishing
 ### 30 October 2020 - Full Team Meeting
 ***
 Agenda:
