@@ -1,3 +1,11 @@
+### 20 November 2020 - Full Team Meeting
+***
+Agenda:
+* Violin svg -> div update
+* Clustering update
+* Pie chart/filtering update
+* Imaging
+### 30 October 2020 - Full Team 
 ### 13 November 2020 - Full Team Meeting
 ***
 Agenda:
