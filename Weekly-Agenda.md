@@ -1,3 +1,9 @@
+### 14 December 2020 - Full Team Meeting
+***
+Agenda:
+* Synchronizing heatmap with updated cohort selection
+* Adding sample track selector box to heatmap (may be useful for violin)
+* Imaging status
 ### 20 November 2020 - Full Team Meeting
 ***
 Agenda:
